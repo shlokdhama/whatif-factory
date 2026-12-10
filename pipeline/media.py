@@ -85,10 +85,31 @@ def cut_audio(src: Path, out: Path, seconds: float) -> Path:
     return out
 
 
-def loudnorm(video: Path, target_lufs: float = -14.0) -> Path:
-    """Normalise audio loudness in place (video stream copied, not re-encoded)."""
+def measure_loudness(video: Path) -> dict:
+    """Integrated loudness (LUFS) and true peak (dBTP) of a file's audio, via ffmpeg's loudnorm analysis pass."""
+    import json as _json
+    r = subprocess.run([ffmpeg_exe(), "-hide_banner", "-nostats", "-i", str(video), "-vn", "-af",
+                        "loudnorm=print_format=json", "-f", "null", "-"], capture_output=True, text=True,
+                       encoding="utf-8", errors="replace")
+    blob = r.stderr[r.stderr.rindex("{"):r.stderr.rindex("}") + 1]
+    d = _json.loads(blob)
+    return {"lufs": float(d["input_i"]), "true_peak": float(d["input_tp"])}
+
+
+def loudnorm(video: Path, target_lufs: float = -14.0, peak_ceiling: float = -1.5) -> Path:
+    """Normalise loudness in place with ONE static gain for the whole file.
+
+    Deliberately not ffmpeg's dynamic loudnorm: that raises quiet stretches (for example the music in
+    gaps between voiceover lines), which breaks the constant music/SFX level rule. The gain is capped so
+    peaks above peak_ceiling are caught by a limiter, which only ever turns loud spikes DOWN.
+    The video stream is copied, not re-encoded.
+    """
+    m = measure_loudness(video)
+    gain = max(-20.0, min(12.0, target_lufs - m["lufs"]))
+    ceiling = 10 ** (peak_ceiling / 20)
+    af = f"volume={gain:.2f}dB,alimiter=limit={ceiling:.3f}:attack=5:release=80:level=disabled"
     tmp = video.with_name(video.stem + ".norm.mp4")
-    run_ffmpeg(["-i", str(video), "-c:v", "copy", "-af", f"loudnorm=I={target_lufs}:TP=-1.5:LRA=11",
+    run_ffmpeg(["-i", str(video), "-c:v", "copy", "-af", af,
                 "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", str(tmp)])
     tmp.replace(video)
     return video

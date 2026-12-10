@@ -70,7 +70,10 @@ voice:
   voice: am_michael            # Kokoro voice id
   speed: 1.05
   whisper_model: base.en       # faster-whisper model size (CPU, int8)
-  music_duck_db: -16           # music level under voice
+  music_duck_db: -16           # music level in voiceover videos, held CONSTANT for the whole video
+  sfx_volume: 0.6              # one SFX level for every cue in voiceover videos
+  # Owner rule: in voiceover videos, music and SFX volume stay the same throughout and are never
+  # raised in the gaps between spoken lines (enforced in Soundtrack.tsx + static loudnorm in media.py).
 
 text_cards:
   seconds_per_word: 0.3

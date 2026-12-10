@@ -25,7 +25,7 @@ export type Timeline = {
   beats: Beat[];
   words: Word[];
   text_events: TextEvent[];
-  audio: { voice: string | null; music: Music | null; sfx: SfxCue[] };
+  audio: { voice: string | null; music: Music | null; sfx: SfxCue[]; sfx_volume?: number };
 };
 
 export const TimelineContext = createContext<Timeline | null>(null);

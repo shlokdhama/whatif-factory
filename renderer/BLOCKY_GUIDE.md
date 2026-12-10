@@ -7,6 +7,7 @@ Read this before writing `src/episodes/<id>/Episode.tsx`. The two demos (`demo-m
 1. **Imports**: only `react`, `remotion`, `three` and `../../blocky`. No other packages, no network, no images from the web.
 2. **Export** exactly `export const Episode: React.FC<{ timeline: Timeline }>`.
 3. Wrap everything in `<EpisodeShell timeline={timeline}>`. The shell already draws captions (voiceover) or text cards (visual), music, voice, SFX, vignette and the end fade. **Don't render the script's text yourself.**
+   - **Audio rule:** never add `<Audio>` elements, and never change music or SFX volume. In voiceover videos, music and SFX stay at one constant level for the whole video (they are never raised in gaps between spoken lines). Extra SFX via `extraSfx` are played at that same level.
 4. One scene per beat or per group of beats: `<BeatScene id="b3">` or `<Span from="b3" to="b5">`. **Inside a scene, time is local** (0 = scene start). Read lengths with `useSpanLength("b3", "b5")` and offsets from the timeline (see `useRel` in demo-earth-stop). **Never hard-code absolute beat times**: they change with every voice take.
 5. Every scene is a `<BlockyScene preset=...>` containing objects plus **exactly one** `<CameraRig keys={...} />`.
 6. **Deterministic**: no `Math.random()`, `Date`, `useFrame`, `useEffect` timers or state. Everything is a pure function of `useLocalTime()` / `useCurrentFrame()`. Use `hash(i, seed)` and `noise2/3` for variety.

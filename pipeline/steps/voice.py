@@ -53,6 +53,34 @@ def pick_music(ctx: RunContext, mood_text: str) -> str:
     return f"assets/music/{best.name}"
 
 
+def level_music(ctx: RunContext, rel: str, window_s: float = 0.4) -> str:
+    """Voiceover rule: make a copy of the music bed whose loudness is the same from start to end.
+
+    Builds/swells inside the track are flattened with a smooth gain curve (RMS over ~0.4 s windows), so
+    the music never gets louder in the gaps between spoken lines. Returns a path relative to renderer/public.
+    """
+    import numpy as np
+    import soundfile as sf
+    src = ctx.root / rel
+    out_rel = f"assets/music/leveled/{src.stem}.wav"
+    out = ctx.root / "renderer" / "public" / out_rel
+    if out.exists() and out.stat().st_mtime >= src.stat().st_mtime:
+        return out_rel
+    a, sr = sf.read(src, always_2d=True)
+    mono = a.mean(axis=1)
+    n = max(1, int(sr * window_s))
+    env = np.sqrt(np.convolve(mono ** 2, np.ones(n) / n, mode="same") + 1e-10)
+    target = float(np.median(env[env > 1e-4])) if np.any(env > 1e-4) else 0.05
+    gain = np.clip(target / env, 0.0, 4.0)          # never boost silence by more than +12 dB
+    k = int(sr * 0.2)                               # smooth the gain so it doesn't pump
+    gain = np.convolve(gain, np.ones(k) / k, mode="same")
+    y = a * gain[:, None]
+    y *= 0.5 / max(1e-6, float(np.max(np.abs(y))))
+    out.parent.mkdir(parents=True, exist_ok=True)
+    sf.write(out, y.astype("float32"), sr)
+    return out_rel
+
+
 def sfx_file(ctx: RunContext, cue: str) -> str | None:
     avail = {p.stem.lower(): p.name for p in (ctx.root / "assets" / "sfx").glob("*") if p.suffix.lower() in AUDIO_EXT}
     cue_l = cue.lower()
@@ -133,14 +161,20 @@ def build_voiceover(ctx: RunContext, script: dict) -> dict:
         b["end"] = spans[i + 1]["start"] - 0.1 if i + 1 < len(beats) else total
     for b in beats:
         b["start"], b["end"] = round(max(0, b["start"]), 3), round(b["end"], 3)
-    music = {"file": pick_music(ctx, script.get("music_mood", "")), "volume": 0.5,
+    music = {"file": level_music(ctx, pick_music(ctx, script.get("music_mood", ""))), "volume": 0.5,
              "duck_volume": round(0.5 * 10 ** (ctx.cfg["voice"]["music_duck_db"] / 20), 4),
              "fade_in": 0.5, "fade_out": 1.5}
     return {"mode": "voiceover", "fps": fps, "duration_s": round(total, 3), "duration_frames": int(round(total * fps)),
             "title": script["title"], "hook": script["hook"],
             "beats": [{k: b.get(k) for k in ("id", "start", "end", "visual", "narration", "on_screen_text") if b.get(k) is not None} for b in beats],
             "words": words, "text_events": [],
-            "audio": {"voice": voice_path, "music": music, "sfx": sfx_events(ctx, beats)}}
+            "audio": {"voice": voice_path, "music": music, "sfx": constant_sfx(ctx, sfx_events(ctx, beats)),
+                      "sfx_volume": ctx.cfg["voice"]["sfx_volume"]}}
+
+
+def constant_sfx(ctx: RunContext, events: list[dict]) -> list[dict]:
+    """Voiceover rule: every SFX plays at the same level (no per-cue boosts)."""
+    return [{**e, "volume": ctx.cfg["voice"]["sfx_volume"]} for e in events]
 
 
 def build_visual(ctx: RunContext, script: dict) -> dict:
