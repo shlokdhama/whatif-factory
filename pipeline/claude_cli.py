@@ -77,6 +77,9 @@ def _extract_json(text: str):
 def _cli_call(ctx: RunContext, model: str, system: str, prompt: str, schema: dict,
               tools: list[str], add_dirs: list[Path]) -> dict:
     exe = shutil.which(ctx.cfg["claude"].get("cli", "claude"))
+    if not exe:  # Task Scheduler may have a thinner PATH; try the default install location
+        cand = Path.home() / ".local" / "bin" / "claude.exe"
+        exe = str(cand) if cand.exists() else None
     if not exe:
         raise UsageLimitError("claude CLI not found on PATH")
     cmd = [exe, "-p", "--safe-mode", "--model", model, "--system-prompt", system,
