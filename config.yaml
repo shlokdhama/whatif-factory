@@ -1,0 +1,94 @@
+# whatif-factory configuration. Secrets live in .env, never here.
+
+timezone: Asia/Kolkata
+posting_time: "19:00"          # local time; the poster job posts approved videos after this
+
+paths:
+  runs: runs
+  memory: memory
+  renderer: renderer
+  out: out
+  models: models               # Kokoro / whisper weights (gitignored)
+
+claude:
+  cli: claude                  # resolved on PATH; override with an absolute path if needed
+  timeout_s: 900
+  # Agent -> model. Overrides the `model:` in .claude/agents/<name>.md frontmatter if set.
+  models:
+    research-tagger: haiku
+    hook: sonnet
+    strategy: sonnet
+    script: opus
+    factcheck: sonnet
+    coder: sonnet
+    coder-escalated: opus
+    cover-caption: haiku
+    lesson: sonnet
+    hook-tester: sonnet
+
+api_fallback:
+  enabled: true
+  budget_usd: 20.0             # refuse further fallback calls once total spend passes this
+  # CLI alias -> API model id, and $ per 1M tokens (input, output)
+  models:
+    opus:   {id: claude-opus-5-5,   input: 4.00, output: 20.00}
+    sonnet: {id: claude-sonnet-5-5, input: 2.00, output: 10.00}
+    haiku:  {id: claude-haiku-5-5,  input: 0.10, output: 0.50}
+  web_search_cost_per_1k: 10.0
+
+gemini:
+  model: gemini-2.5-flash-lite # optional second-opinion fact checker (free tier)
+
+research:
+  outlier_multiplier: 10       # outlier = views >= N x account median
+  media_per_account: 30
+  hook_seconds: 5
+
+script:
+  max_same_mode_streak: 3
+  voiceover_words: [100, 140]
+  voiceover_seconds: [35, 55]
+  visual_seconds: [20, 45]
+  max_text_card_words: 8
+
+factcheck:
+  max_rewrite_rounds: 2
+
+render:
+  width: 1080
+  height: 1920
+  fps: 30
+  concurrency: 4               # Remotion render concurrency (CPU threads)
+  max_retries: 3
+  escalate_after_failures: 2   # switch coder sonnet -> opus after this many failures
+  video_bitrate: 12M           # Instagram rejects >25 Mbps
+  stills_for_review: 4
+  loudness_lufs: -14           # social platforms normalise to about -14 LUFS
+
+voice:
+  engine: kokoro
+  voice: am_michael            # Kokoro voice id
+  speed: 1.05
+  whisper_model: base.en       # faster-whisper model size (CPU, int8)
+  music_duck_db: -16           # music level under voice
+
+text_cards:
+  seconds_per_word: 0.3
+  min_seconds: 1.2
+
+analytics:
+  measure_after_hours: 72
+  median_window: 15
+  hit_multiplier: 1.5
+  flop_multiplier: 0.6
+  min_posts_per_mode_for_comparison: 5
+
+style:
+  default: blocky3d
+
+telegram:
+  approval_timeout_hours: 20
+
+youtube:
+  privacy: public              # unverified API projects may be forced to private by Google
+  category_id: "28"            # Science & Technology

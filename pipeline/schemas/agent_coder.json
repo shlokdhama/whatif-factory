@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "agent_coder",
+  "type": "object",
+  "properties": {
+    "code": {
+      "type": "string",
+      "minLength": 200
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "code",
+    "notes"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "agent_hook_tester",
+  "type": "object",
+  "properties": {
+    "variants": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "pattern_name": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "opening_template": {
+            "type": "string"
+          },
+          "based_on": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "pattern_name",
+          "description",
+          "opening_template",
+          "based_on"
+        ]
+      },
+      "minItems": 1,
+      "maxItems": 5
+    }
+  },
+  "required": [
+    "variants"
+  ]
+}

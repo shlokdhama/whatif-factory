@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "outliers",
+  "type": "object",
+  "properties": {
+    "date": {
+      "type": "string"
+    },
+    "accounts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "username": {
+            "type": "string"
+          },
+          "median_views": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "media_count": {
+            "type": "integer"
+          },
+          "metric": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "username"
+        ]
+      }
+    },
+    "outliers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "account": {
+            "type": "string"
+          },
+          "view_count": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "multiple": {
+            "type": "number"
+          },
+          "caption": {
+            "type": "string"
+          },
+          "hook_confidence": {
+            "type": "string",
+            "enum": [
+              "high",
+              "low"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "account",
+          "multiple",
+          "hook_confidence"
+        ]
+      }
+    }
+  },
+  "required": [
+    "date",
+    "accounts",
+    "outliers"
+  ]
+}

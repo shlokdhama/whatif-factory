@@ -1,0 +1,113 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "agent_script",
+  "type": "object",
+  "properties": {
+    "mode": {
+      "type": "string",
+      "enum": [
+        "voiceover",
+        "visual"
+      ]
+    },
+    "mode_reason": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "hook": {
+      "type": "object",
+      "properties": {
+        "pattern": {
+          "type": "string"
+        },
+        "text": {
+          "type": "string"
+        },
+        "visual": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "pattern",
+        "text",
+        "visual"
+      ]
+    },
+    "music_mood": {
+      "type": "string"
+    },
+    "beats": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "visual": {
+            "type": "string"
+          },
+          "narration": {
+            "type": "string"
+          },
+          "on_screen_text": {
+            "type": "string"
+          },
+          "duration_s": {
+            "type": "number"
+          },
+          "sfx": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "music_cue": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "visual"
+        ]
+      },
+      "minItems": 3
+    },
+    "claims": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "text": {
+            "type": "string"
+          },
+          "beat_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "id",
+          "text",
+          "beat_ids"
+        ]
+      }
+    }
+  },
+  "required": [
+    "mode",
+    "mode_reason",
+    "title",
+    "hook",
+    "music_mood",
+    "beats",
+    "claims"
+  ]
+}

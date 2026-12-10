@@ -1,0 +1,267 @@
+{
+  "mode": "visual",
+  "fps": 30,
+  "duration_s": 31.6,
+  "duration_frames": 948,
+  "title": "What if Earth stopped spinning for 5 seconds?",
+  "hook": {
+    "pattern": "impossible-premise-countdown",
+    "text": "EARTH STOPS SPINNING FOR *5 SECONDS*",
+    "visual": "Spinning voxel Earth slams to a halt; countdown appears."
+  },
+  "beats": [
+    {
+      "id": "b1",
+      "start": 0.0,
+      "end": 3.0,
+      "visual": "Voxel Earth spinning fast, then jolts to a stop with a shake.",
+      "on_screen_text": "Earth stops spinning"
+    },
+    {
+      "id": "b2",
+      "start": 3.0,
+      "end": 5.6,
+      "visual": "Countdown 5.00 pops in over frozen Earth.",
+      "on_screen_text": "for just *5 seconds*"
+    },
+    {
+      "id": "b3",
+      "start": 5.6,
+      "end": 9.2,
+      "visual": "Calm town street at the equator, people walking, trees, cars.",
+      "on_screen_text": "The equator moves *1,670 km/h*"
+    },
+    {
+      "id": "b4",
+      "start": 9.2,
+      "end": 11.8,
+      "visual": "Ground freezes, everyone pauses mid-step, camera shake.",
+      "on_screen_text": "The ground stops..."
+    },
+    {
+      "id": "b5",
+      "start": 11.8,
+      "end": 15.2,
+      "visual": "People, cars and trees are flung east, tumbling through the air.",
+      "on_screen_text": "...but *you* don't"
+    },
+    {
+      "id": "b6",
+      "start": 15.2,
+      "end": 18.6,
+      "visual": "Buildings crumble, debris streams sideways, dust everywhere.",
+      "on_screen_text": "Winds faster than *any hurricane*"
+    },
+    {
+      "id": "b7",
+      "start": 18.6,
+      "end": 22.0,
+      "visual": "Giant voxel wave rolls across the coast.",
+      "on_screen_text": "Oceans surge *onto land*"
+    },
+    {
+      "id": "b8",
+      "start": 22.0,
+      "end": 25.0,
+      "visual": "Earth from space jolts back into rotation.",
+      "on_screen_text": "Then it spins again..."
+    },
+    {
+      "id": "b9",
+      "start": 25.0,
+      "end": 28.2,
+      "visual": "Debris flung the other way, dust clouds.",
+      "on_screen_text": "...and it all happens *again*"
+    },
+    {
+      "id": "b10",
+      "start": 28.2,
+      "end": 30.8,
+      "visual": "Pull out to a battered Earth; quiet ending.",
+      "on_screen_text": "So... *let's not.*"
+    }
+  ],
+  "words": [],
+  "text_events": [
+    {
+      "text": "Earth stops spinning",
+      "start": 0.15,
+      "end": 2.7,
+      "beat_id": "b1",
+      "kind": "card"
+    },
+    {
+      "text": "for just *5 seconds*",
+      "start": 3.15,
+      "end": 5.36,
+      "beat_id": "b2",
+      "kind": "card"
+    },
+    {
+      "text": "The equator moves *1,670 km/h*",
+      "start": 5.75,
+      "end": 8.81,
+      "beat_id": "b3",
+      "kind": "card"
+    },
+    {
+      "text": "The ground stops...",
+      "start": 9.35,
+      "end": 11.56,
+      "beat_id": "b4",
+      "kind": "card"
+    },
+    {
+      "text": "...but *you* don't",
+      "start": 11.95,
+      "end": 14.84,
+      "beat_id": "b5",
+      "kind": "card"
+    },
+    {
+      "text": "Winds faster than *any hurricane*",
+      "start": 15.35,
+      "end": 18.24,
+      "beat_id": "b6",
+      "kind": "card"
+    },
+    {
+      "text": "Oceans surge *onto land*",
+      "start": 18.75,
+      "end": 21.64,
+      "beat_id": "b7",
+      "kind": "card"
+    },
+    {
+      "text": "Then it spins again...",
+      "start": 22.15,
+      "end": 24.7,
+      "beat_id": "b8",
+      "kind": "card"
+    },
+    {
+      "text": "...and it all happens *again*",
+      "start": 25.15,
+      "end": 27.87,
+      "beat_id": "b9",
+      "kind": "card"
+    },
+    {
+      "text": "So... *let's not.*",
+      "start": 28.35,
+      "end": 30.56,
+      "beat_id": "b10",
+      "kind": "card"
+    }
+  ],
+  "audio": {
+    "voice": null,
+    "music": {
+      "file": "assets/music/gen_epic.wav",
+      "volume": 0.8,
+      "duck_volume": null,
+      "fade_in": 0.2,
+      "fade_out": 1.2
+    },
+    "sfx": [
+      {
+        "file": "assets/sfx/riser.wav",
+        "start": 0.05,
+        "volume": 0.75,
+        "cue": "riser",
+        "beat_id": "b1"
+      },
+      {
+        "file": "assets/sfx/impact.wav",
+        "start": 2.4,
+        "volume": 0.75,
+        "cue": "impact at end",
+        "beat_id": "b1"
+      },
+      {
+        "file": "assets/sfx/tick.wav",
+        "start": 3.05,
+        "volume": 0.75,
+        "cue": "tick",
+        "beat_id": "b2"
+      },
+      {
+        "file": "assets/sfx/wind.wav",
+        "start": 5.65,
+        "volume": 0.75,
+        "cue": "wind",
+        "beat_id": "b3"
+      },
+      {
+        "file": "assets/sfx/impact.wav",
+        "start": 9.25,
+        "volume": 0.75,
+        "cue": "impact",
+        "beat_id": "b4"
+      },
+      {
+        "file": "assets/sfx/whoosh.wav",
+        "start": 11.85,
+        "volume": 0.75,
+        "cue": "whoosh",
+        "beat_id": "b5"
+      },
+      {
+        "file": "assets/sfx/wind.wav",
+        "start": 12.0,
+        "volume": 0.75,
+        "cue": "wind",
+        "beat_id": "b5"
+      },
+      {
+        "file": "assets/sfx/rumble.wav",
+        "start": 15.25,
+        "volume": 0.75,
+        "cue": "rumble",
+        "beat_id": "b6"
+      },
+      {
+        "file": "assets/sfx/boom.wav",
+        "start": 15.4,
+        "volume": 0.75,
+        "cue": "boom",
+        "beat_id": "b6"
+      },
+      {
+        "file": "assets/sfx/whoosh.wav",
+        "start": 18.65,
+        "volume": 0.75,
+        "cue": "whoosh",
+        "beat_id": "b7"
+      },
+      {
+        "file": "assets/sfx/rumble.wav",
+        "start": 18.8,
+        "volume": 0.75,
+        "cue": "rumble",
+        "beat_id": "b7"
+      },
+      {
+        "file": "assets/sfx/riser.wav",
+        "start": 22.05,
+        "volume": 0.75,
+        "cue": "riser",
+        "beat_id": "b8"
+      },
+      {
+        "file": "assets/sfx/boom.wav",
+        "start": 25.05,
+        "volume": 0.75,
+        "cue": "boom",
+        "beat_id": "b9"
+      },
+      {
+        "file": "assets/sfx/chime.wav",
+        "start": 28.25,
+        "volume": 0.75,
+        "cue": "chime",
+        "beat_id": "b10"
+      }
+    ]
+  }
+}

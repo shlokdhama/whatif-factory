@@ -1,0 +1,817 @@
+{
+  "mode": "voiceover",
+  "fps": 30,
+  "duration_s": 53.43,
+  "duration_frames": 1603,
+  "title": "What if the Moon disappeared?",
+  "hook": {
+    "pattern": "impossible-premise-instant",
+    "text": "What if the Moon just... disappeared?",
+    "visual": "Full moon over a sleepy voxel town; it pops out of existence."
+  },
+  "beats": [
+    {
+      "id": "b1",
+      "start": 0,
+      "end": 5.013,
+      "visual": "Night town on hills, a figure looks up at a huge full moon; the moon implodes in sparkles and vanishes.",
+      "narration": "What if the Moon just disappeared? One second it's there. The next, gone."
+    },
+    {
+      "id": "b2",
+      "start": 5.013,
+      "end": 13.431,
+      "visual": "Same town, lighting drops to deep night, windows glow, stars sharpen.",
+      "narration": "Nights would instantly get darker. Moonlight is just sunlight bouncing off the Moon, and now there's nothing left to bounce off."
+    },
+    {
+      "id": "b3",
+      "start": 13.431,
+      "end": 21.978,
+      "visual": "Beach with voxel ocean; tide line drops and barely moves.",
+      "narration": "Then the oceans change. The Moon's gravity drives most of our tides, so tides would shrink to roughly a third of their size."
+    },
+    {
+      "id": "b4",
+      "start": 21.978,
+      "end": 28.434,
+      "visual": "Close-up of a tide pool drying out, sparkles of drying water.",
+      "narration": "Tide pools and the creatures that live in them, from crabs to starfish, would struggle to survive."
+    },
+    {
+      "id": "b5",
+      "start": 28.434,
+      "end": 38.858,
+      "visual": "Dark beach, tiny turtle hatchlings wander in every direction.",
+      "narration": "Animals that time their lives by moonlight would be thrown off, like corals that spawn under the full moon, and baby sea turtles that crawl toward the bright sea."
+    },
+    {
+      "id": "b6",
+      "start": 38.858,
+      "end": 48.258,
+      "visual": "Space: voxel Earth alone, its tilt wobbling dramatically.",
+      "narration": "And the big one. The Moon steadies Earth's tilt. Without it, over millions of years, our axis could wobble wildly, scrambling the seasons."
+    },
+    {
+      "id": "b7",
+      "start": 48.258,
+      "end": 53.43,
+      "visual": "Moon reappears beside Earth; slow pull-out with the Sun's glow.",
+      "narration": "So the Moon isn't just pretty. It's quietly holding our world together."
+    }
+  ],
+  "words": [
+    {
+      "text": "What",
+      "start": 0.0,
+      "end": 0.32
+    },
+    {
+      "text": "if",
+      "start": 0.32,
+      "end": 0.42
+    },
+    {
+      "text": "the",
+      "start": 0.42,
+      "end": 0.56
+    },
+    {
+      "text": "Moon",
+      "start": 0.56,
+      "end": 0.76
+    },
+    {
+      "text": "just",
+      "start": 0.76,
+      "end": 1.02
+    },
+    {
+      "text": "disappeared?",
+      "start": 1.02,
+      "end": 1.46
+    },
+    {
+      "text": "One",
+      "start": 2.12,
+      "end": 2.22
+    },
+    {
+      "text": "second",
+      "start": 2.22,
+      "end": 2.6
+    },
+    {
+      "text": "it's",
+      "start": 2.6,
+      "end": 2.86
+    },
+    {
+      "text": "there.",
+      "start": 2.86,
+      "end": 3.06
+    },
+    {
+      "text": "The",
+      "start": 3.56,
+      "end": 3.64
+    },
+    {
+      "text": "next,",
+      "start": 3.64,
+      "end": 3.88
+    },
+    {
+      "text": "gone.",
+      "start": 3.88,
+      "end": 4.24
+    },
+    {
+      "text": "Nights",
+      "start": 5.08,
+      "end": 5.38
+    },
+    {
+      "text": "would",
+      "start": 5.38,
+      "end": 5.6
+    },
+    {
+      "text": "instantly",
+      "start": 5.6,
+      "end": 6.02
+    },
+    {
+      "text": "get",
+      "start": 6.02,
+      "end": 6.34
+    },
+    {
+      "text": "darker.",
+      "start": 6.34,
+      "end": 6.68
+    },
+    {
+      "text": "Moonlight",
+      "start": 7.46,
+      "end": 7.7
+    },
+    {
+      "text": "is",
+      "start": 7.7,
+      "end": 8.12
+    },
+    {
+      "text": "just",
+      "start": 8.12,
+      "end": 8.36
+    },
+    {
+      "text": "sunlight",
+      "start": 8.36,
+      "end": 8.76
+    },
+    {
+      "text": "bouncing",
+      "start": 8.76,
+      "end": 9.18
+    },
+    {
+      "text": "off",
+      "start": 9.18,
+      "end": 9.68
+    },
+    {
+      "text": "the",
+      "start": 9.68,
+      "end": 9.84
+    },
+    {
+      "text": "Moon,",
+      "start": 9.84,
+      "end": 10.12
+    },
+    {
+      "text": "and",
+      "start": 10.42,
+      "end": 10.74
+    },
+    {
+      "text": "now",
+      "start": 10.74,
+      "end": 11.0
+    },
+    {
+      "text": "there's",
+      "start": 11.0,
+      "end": 11.46
+    },
+    {
+      "text": "nothing",
+      "start": 11.46,
+      "end": 11.76
+    },
+    {
+      "text": "left",
+      "start": 11.76,
+      "end": 12.02
+    },
+    {
+      "text": "to",
+      "start": 12.02,
+      "end": 12.24
+    },
+    {
+      "text": "bounce",
+      "start": 12.24,
+      "end": 12.46
+    },
+    {
+      "text": "off.",
+      "start": 12.46,
+      "end": 12.8
+    },
+    {
+      "text": "Then",
+      "start": 13.6,
+      "end": 13.65
+    },
+    {
+      "text": "the",
+      "start": 13.64,
+      "end": 13.76
+    },
+    {
+      "text": "oceans",
+      "start": 13.76,
+      "end": 14.04
+    },
+    {
+      "text": "change.",
+      "start": 14.04,
+      "end": 14.52
+    },
+    {
+      "text": "The",
+      "start": 15.56,
+      "end": 15.61
+    },
+    {
+      "text": "Moon's",
+      "start": 15.58,
+      "end": 15.96
+    },
+    {
+      "text": "gravity",
+      "start": 15.96,
+      "end": 16.26
+    },
+    {
+      "text": "drives",
+      "start": 16.26,
+      "end": 16.68
+    },
+    {
+      "text": "most",
+      "start": 16.68,
+      "end": 17.24
+    },
+    {
+      "text": "of",
+      "start": 17.24,
+      "end": 17.42
+    },
+    {
+      "text": "our",
+      "start": 17.42,
+      "end": 17.52
+    },
+    {
+      "text": "tides,",
+      "start": 17.52,
+      "end": 17.76
+    },
+    {
+      "text": "so",
+      "start": 18.38,
+      "end": 18.56
+    },
+    {
+      "text": "tides",
+      "start": 18.56,
+      "end": 18.88
+    },
+    {
+      "text": "would",
+      "start": 18.88,
+      "end": 19.28
+    },
+    {
+      "text": "shrink",
+      "start": 19.28,
+      "end": 19.52
+    },
+    {
+      "text": "to",
+      "start": 19.52,
+      "end": 19.74
+    },
+    {
+      "text": "roughly",
+      "start": 19.74,
+      "end": 19.98
+    },
+    {
+      "text": "a",
+      "start": 19.98,
+      "end": 20.32
+    },
+    {
+      "text": "third",
+      "start": 20.32,
+      "end": 20.6
+    },
+    {
+      "text": "of",
+      "start": 20.6,
+      "end": 20.78
+    },
+    {
+      "text": "their",
+      "start": 20.78,
+      "end": 20.9
+    },
+    {
+      "text": "size.",
+      "start": 20.9,
+      "end": 21.3
+    },
+    {
+      "text": "Tide",
+      "start": 22.06,
+      "end": 22.22
+    },
+    {
+      "text": "pools",
+      "start": 22.22,
+      "end": 22.6
+    },
+    {
+      "text": "and",
+      "start": 22.6,
+      "end": 23.04
+    },
+    {
+      "text": "the",
+      "start": 23.04,
+      "end": 23.16
+    },
+    {
+      "text": "creatures",
+      "start": 23.16,
+      "end": 23.42
+    },
+    {
+      "text": "that",
+      "start": 23.42,
+      "end": 23.84
+    },
+    {
+      "text": "live",
+      "start": 23.84,
+      "end": 24.06
+    },
+    {
+      "text": "in",
+      "start": 24.06,
+      "end": 24.26
+    },
+    {
+      "text": "them,",
+      "start": 24.26,
+      "end": 24.44
+    },
+    {
+      "text": "from",
+      "start": 24.66,
+      "end": 24.8
+    },
+    {
+      "text": "crabs",
+      "start": 24.8,
+      "end": 25.06
+    },
+    {
+      "text": "to",
+      "start": 25.06,
+      "end": 25.48
+    },
+    {
+      "text": "starfish,",
+      "start": 25.48,
+      "end": 26.02
+    },
+    {
+      "text": "would",
+      "start": 26.46,
+      "end": 26.66
+    },
+    {
+      "text": "struggle",
+      "start": 26.66,
+      "end": 26.94
+    },
+    {
+      "text": "to",
+      "start": 26.94,
+      "end": 27.28
+    },
+    {
+      "text": "survive.",
+      "start": 27.28,
+      "end": 27.6
+    },
+    {
+      "text": "Animals",
+      "start": 28.38,
+      "end": 28.94
+    },
+    {
+      "text": "that",
+      "start": 28.94,
+      "end": 29.22
+    },
+    {
+      "text": "time",
+      "start": 29.22,
+      "end": 29.54
+    },
+    {
+      "text": "their",
+      "start": 29.54,
+      "end": 29.8
+    },
+    {
+      "text": "lives",
+      "start": 29.8,
+      "end": 30.08
+    },
+    {
+      "text": "by",
+      "start": 30.08,
+      "end": 30.48
+    },
+    {
+      "text": "moonlight",
+      "start": 30.48,
+      "end": 31.0
+    },
+    {
+      "text": "would",
+      "start": 31.0,
+      "end": 31.22
+    },
+    {
+      "text": "be",
+      "start": 31.22,
+      "end": 31.36
+    },
+    {
+      "text": "thrown",
+      "start": 31.36,
+      "end": 31.56
+    },
+    {
+      "text": "off,",
+      "start": 31.56,
+      "end": 31.92
+    },
+    {
+      "text": "like",
+      "start": 32.42,
+      "end": 32.62
+    },
+    {
+      "text": "corals",
+      "start": 32.62,
+      "end": 33.16
+    },
+    {
+      "text": "that",
+      "start": 33.16,
+      "end": 33.34
+    },
+    {
+      "text": "spawn",
+      "start": 33.34,
+      "end": 33.62
+    },
+    {
+      "text": "under",
+      "start": 33.62,
+      "end": 34.0
+    },
+    {
+      "text": "the",
+      "start": 34.0,
+      "end": 34.14
+    },
+    {
+      "text": "full",
+      "start": 34.14,
+      "end": 34.34
+    },
+    {
+      "text": "moon,",
+      "start": 34.34,
+      "end": 34.64
+    },
+    {
+      "text": "and",
+      "start": 35.32,
+      "end": 35.4
+    },
+    {
+      "text": "baby",
+      "start": 35.4,
+      "end": 35.64
+    },
+    {
+      "text": "sea",
+      "start": 35.64,
+      "end": 36.08
+    },
+    {
+      "text": "turtles",
+      "start": 36.08,
+      "end": 36.42
+    },
+    {
+      "text": "that",
+      "start": 36.42,
+      "end": 36.84
+    },
+    {
+      "text": "crawl",
+      "start": 36.84,
+      "end": 37.1
+    },
+    {
+      "text": "toward",
+      "start": 37.1,
+      "end": 37.6
+    },
+    {
+      "text": "the",
+      "start": 37.6,
+      "end": 37.7
+    },
+    {
+      "text": "bright",
+      "start": 37.7,
+      "end": 37.92
+    },
+    {
+      "text": "sea.",
+      "start": 37.92,
+      "end": 38.24
+    },
+    {
+      "text": "And",
+      "start": 39.0,
+      "end": 39.12
+    },
+    {
+      "text": "the",
+      "start": 39.12,
+      "end": 39.22
+    },
+    {
+      "text": "big",
+      "start": 39.22,
+      "end": 39.38
+    },
+    {
+      "text": "one.",
+      "start": 39.38,
+      "end": 39.6
+    },
+    {
+      "text": "The",
+      "start": 40.2,
+      "end": 40.32
+    },
+    {
+      "text": "Moon",
+      "start": 40.32,
+      "end": 40.56
+    },
+    {
+      "text": "steadies",
+      "start": 40.56,
+      "end": 41.1
+    },
+    {
+      "text": "Earth's",
+      "start": 41.1,
+      "end": 41.58
+    },
+    {
+      "text": "tilt.",
+      "start": 41.58,
+      "end": 41.84
+    },
+    {
+      "text": "Without",
+      "start": 42.52,
+      "end": 42.7
+    },
+    {
+      "text": "it,",
+      "start": 42.7,
+      "end": 42.96
+    },
+    {
+      "text": "over",
+      "start": 42.96,
+      "end": 43.22
+    },
+    {
+      "text": "millions",
+      "start": 43.22,
+      "end": 43.42
+    },
+    {
+      "text": "of",
+      "start": 43.42,
+      "end": 43.8
+    },
+    {
+      "text": "years,",
+      "start": 43.8,
+      "end": 44.08
+    },
+    {
+      "text": "our",
+      "start": 44.08,
+      "end": 44.44
+    },
+    {
+      "text": "axis",
+      "start": 44.44,
+      "end": 44.84
+    },
+    {
+      "text": "could",
+      "start": 44.84,
+      "end": 45.1
+    },
+    {
+      "text": "wobble",
+      "start": 45.1,
+      "end": 45.54
+    },
+    {
+      "text": "wildly,",
+      "start": 45.54,
+      "end": 45.98
+    },
+    {
+      "text": "scrambling",
+      "start": 46.68,
+      "end": 46.78
+    },
+    {
+      "text": "the",
+      "start": 46.78,
+      "end": 47.16
+    },
+    {
+      "text": "seasons.",
+      "start": 47.16,
+      "end": 47.48
+    },
+    {
+      "text": "So",
+      "start": 48.34,
+      "end": 48.5
+    },
+    {
+      "text": "the",
+      "start": 48.5,
+      "end": 48.6
+    },
+    {
+      "text": "Moon",
+      "start": 48.6,
+      "end": 48.76
+    },
+    {
+      "text": "isn't",
+      "start": 48.76,
+      "end": 49.24
+    },
+    {
+      "text": "just",
+      "start": 49.24,
+      "end": 49.38
+    },
+    {
+      "text": "pretty.",
+      "start": 49.38,
+      "end": 49.62
+    },
+    {
+      "text": "It's",
+      "start": 50.24,
+      "end": 50.42
+    },
+    {
+      "text": "quietly",
+      "start": 50.42,
+      "end": 50.72
+    },
+    {
+      "text": "holding",
+      "start": 50.72,
+      "end": 51.2
+    },
+    {
+      "text": "our",
+      "start": 51.2,
+      "end": 51.5
+    },
+    {
+      "text": "world",
+      "start": 51.5,
+      "end": 51.74
+    },
+    {
+      "text": "together.",
+      "start": 51.74,
+      "end": 52.08
+    }
+  ],
+  "text_events": [],
+  "audio": {
+    "voice": "episodes/demo-moon/voice.wav",
+    "music": {
+      "file": "assets/music/gen_mysterious.wav",
+      "volume": 0.5,
+      "duck_volume": 0.0792,
+      "fade_in": 0.5,
+      "fade_out": 1.5
+    },
+    "sfx": [
+      {
+        "file": "assets/sfx/riser.wav",
+        "start": 0.05,
+        "volume": 0.75,
+        "cue": "riser",
+        "beat_id": "b1"
+      },
+      {
+        "file": "assets/sfx/pop.wav",
+        "start": 4.413,
+        "volume": 0.75,
+        "cue": "pop at end",
+        "beat_id": "b1"
+      },
+      {
+        "file": "assets/sfx/wind.wav",
+        "start": 5.063,
+        "volume": 0.75,
+        "cue": "wind",
+        "beat_id": "b2"
+      },
+      {
+        "file": "assets/sfx/whoosh.wav",
+        "start": 13.481,
+        "volume": 0.75,
+        "cue": "whoosh",
+        "beat_id": "b3"
+      },
+      {
+        "file": "assets/sfx/tick.wav",
+        "start": 28.484,
+        "volume": 0.75,
+        "cue": "tick",
+        "beat_id": "b5"
+      },
+      {
+        "file": "assets/sfx/rumble.wav",
+        "start": 38.908,
+        "volume": 0.75,
+        "cue": "rumble",
+        "beat_id": "b6"
+      },
+      {
+        "file": "assets/sfx/chime.wav",
+        "start": 48.308,
+        "volume": 0.75,
+        "cue": "chime",
+        "beat_id": "b7"
+      }
+    ]
+  }
+}

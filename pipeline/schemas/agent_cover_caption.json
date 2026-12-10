@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "agent_cover_caption",
+  "type": "object",
+  "properties": {
+    "cover_index": {
+      "type": "integer"
+    },
+    "ig_caption": {
+      "type": "string"
+    },
+    "hashtags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 15
+    },
+    "yt_title": {
+      "type": "string",
+      "maxLength": 100
+    },
+    "yt_description": {
+      "type": "string"
+    },
+    "yt_tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "required": [
+    "cover_index",
+    "ig_caption",
+    "hashtags",
+    "yt_title",
+    "yt_description",
+    "yt_tags"
+  ]
+}

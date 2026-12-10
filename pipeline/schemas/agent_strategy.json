@@ -1,0 +1,37 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "agent_strategy",
+  "type": "object",
+  "properties": {
+    "topic": {
+      "type": "string"
+    },
+    "question": {
+      "type": "string",
+      "description": "the 'What if...?' question as it will appear"
+    },
+    "idea_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "reason": {
+      "type": "string"
+    },
+    "suggested_hook_pattern": {
+      "type": "string"
+    },
+    "visual_potential": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "topic",
+    "question",
+    "idea_id",
+    "reason",
+    "suggested_hook_pattern",
+    "visual_potential"
+  ]
+}

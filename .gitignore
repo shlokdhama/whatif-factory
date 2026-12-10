@@ -1,0 +1,35 @@
+# secrets
+.env
+secrets/
+youtube_token.json
+
+# outputs
+runs/
+out/
+*.mp4
+*.wav
+*.mp3.tmp
+
+# models / weights
+models/
+*.onnx
+*.bin
+*.pt
+
+# node / python
+node_modules/
+renderer/build/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# renderer outputs / copies
+renderer/public/assets/
+renderer/public/episodes/
+renderer/src/episodes/2*/
+out/

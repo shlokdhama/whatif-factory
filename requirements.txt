@@ -1,0 +1,15 @@
+pyyaml>=6.0
+python-dotenv>=1.0
+jsonschema>=4.21
+requests>=2.31
+anthropic>=0.70
+numpy>=1.26
+soundfile>=0.12
+imageio-ffmpeg>=0.5
+kokoro-onnx>=0.4
+faster-whisper>=1.0
+google-api-python-client>=2.120
+google-auth-oauthlib>=1.2
+google-auth-httplib2>=0.2
+pytest>=8.0
+tzdata>=2024.1

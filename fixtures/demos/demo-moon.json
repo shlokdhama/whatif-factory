@@ -1,0 +1,23 @@
+{
+  "mode": "voiceover",
+  "mode_reason": "Cause-and-effect chain (light, tides, wildlife, axial tilt) that needs explaining.",
+  "title": "What if the Moon disappeared?",
+  "hook": {"pattern": "impossible-premise-instant", "text": "What if the Moon just... disappeared?", "visual": "Full moon over a sleepy voxel town; it pops out of existence."},
+  "music_mood": "mysterious, wonder",
+  "beats": [
+    {"id": "b1", "narration": "What if the Moon just disappeared? One second it's there. The next, gone.", "visual": "Night town on hills, a figure looks up at a huge full moon; the moon implodes in sparkles and vanishes.", "sfx": ["riser", "pop at end"]},
+    {"id": "b2", "narration": "Nights would instantly get darker. Moonlight is just sunlight bouncing off the Moon, and now there's nothing left to bounce off.", "visual": "Same town, lighting drops to deep night, windows glow, stars sharpen.", "sfx": ["wind"]},
+    {"id": "b3", "narration": "Then the oceans change. The Moon's gravity drives most of our tides, so tides would shrink to roughly a third of their size.", "visual": "Beach with voxel ocean; tide line drops and barely moves.", "sfx": ["whoosh"]},
+    {"id": "b4", "narration": "Tide pools and the creatures that live in them, from crabs to starfish, would struggle to survive.", "visual": "Close-up of a tide pool drying out, sparkles of drying water.", "sfx": []},
+    {"id": "b5", "narration": "Animals that time their lives by moonlight would be thrown off, like corals that spawn under the full moon, and baby sea turtles that crawl toward the bright sea.", "visual": "Dark beach, tiny turtle hatchlings wander in every direction.", "sfx": ["tick"]},
+    {"id": "b6", "narration": "And the big one. The Moon steadies Earth's tilt. Without it, over millions of years, our axis could wobble wildly, scrambling the seasons.", "visual": "Space: voxel Earth alone, its tilt wobbling dramatically.", "sfx": ["rumble"]},
+    {"id": "b7", "narration": "So the Moon isn't just pretty. It's quietly holding our world together.", "visual": "Moon reappears beside Earth; slow pull-out with the Sun's glow.", "sfx": ["chime"]}
+  ],
+  "claims": [
+    {"id": "c1", "text": "Moonlight is sunlight reflected off the Moon.", "beat_ids": ["b2"]},
+    {"id": "c2", "text": "The Moon's gravity drives most of Earth's tides; without it tides would be roughly a third of their size (solar tides only).", "beat_ids": ["b3"]},
+    {"id": "c3", "text": "Many coral species spawn in sync with the lunar cycle, cued by moonlight.", "beat_ids": ["b5"]},
+    {"id": "c4", "text": "Sea turtle hatchlings orient toward the brighter horizon over the sea.", "beat_ids": ["b5"]},
+    {"id": "c5", "text": "The Moon stabilises Earth's axial tilt; without it the obliquity could vary much more over millions of years.", "beat_ids": ["b6"]}
+  ]
+}

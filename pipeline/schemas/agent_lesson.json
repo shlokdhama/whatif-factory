@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "agent_lesson",
+  "type": "object",
+  "properties": {
+    "lesson": {
+      "type": "string"
+    },
+    "applies_to": {
+      "type": "string",
+      "enum": [
+        "strategy",
+        "script",
+        "hook",
+        "mode",
+        "style",
+        "general"
+      ]
+    },
+    "evidence": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "lesson",
+    "applies_to",
+    "evidence"
+  ]
+}

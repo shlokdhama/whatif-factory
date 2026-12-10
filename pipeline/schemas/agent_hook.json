@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "agent_hook",
+  "type": "object",
+  "properties": {
+    "patterns": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "outlier_id": {
+            "type": "string"
+          },
+          "pattern_name": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "opening_template": {
+            "type": "string",
+            "description": "abstract template with placeholders, never the creator's words"
+          },
+          "why_it_works": {
+            "type": "string"
+          },
+          "mode_fit": {
+            "type": "string",
+            "enum": [
+              "voiceover",
+              "visual",
+              "both"
+            ]
+          }
+        },
+        "required": [
+          "outlier_id",
+          "pattern_name",
+          "description",
+          "opening_template",
+          "why_it_works",
+          "mode_fit"
+        ]
+      }
+    }
+  },
+  "required": [
+    "patterns"
+  ]
+}
