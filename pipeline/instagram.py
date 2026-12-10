@@ -142,7 +142,7 @@ class Instagram:
         return out
 
     # ---------- token ----------
-    def refresh_token(self) -> str:
+    def refresh_token(self) -> tuple[str, int | None]:
         app_id, secret = os.environ.get("META_APP_ID"), os.environ.get("META_APP_SECRET")
         if not (app_id and secret and self.token):
             raise InstagramError("META_APP_ID, META_APP_SECRET and IG_ACCESS_TOKEN are required")
