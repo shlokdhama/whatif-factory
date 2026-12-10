@@ -1,0 +1,137 @@
+{
+  "mode": "visual",
+  "mode_reason": "Pure spectacle: people and oceans flung by inertia read instantly without narration.",
+  "title": "What if Earth stopped spinning for 5 seconds?",
+  "hook": {
+    "pattern": "impossible-premise-countdown",
+    "text": "EARTH STOPS SPINNING FOR *5 SECONDS*",
+    "visual": "Spinning voxel Earth slams to a halt; countdown appears."
+  },
+  "music_mood": "tense, epic",
+  "beats": [
+    {
+      "id": "b1",
+      "on_screen_text": "Earth stops spinning",
+      "duration_s": 3.0,
+      "visual": "Voxel Earth spinning fast, then jolts to a stop with a shake.",
+      "sfx": [
+        "riser",
+        "impact at end"
+      ]
+    },
+    {
+      "id": "b2",
+      "on_screen_text": "for just *5 seconds*",
+      "duration_s": 2.6,
+      "visual": "Countdown 5.00 pops in over frozen Earth.",
+      "sfx": [
+        "tick"
+      ]
+    },
+    {
+      "id": "b3",
+      "on_screen_text": "The equator moves *1,670 km/h*",
+      "duration_s": 3.6,
+      "visual": "Calm town street at the equator, people walking, trees, cars.",
+      "sfx": [
+        "wind"
+      ]
+    },
+    {
+      "id": "b4",
+      "on_screen_text": "The ground stops...",
+      "duration_s": 2.6,
+      "visual": "Ground freezes, everyone pauses mid-step, camera shake.",
+      "sfx": [
+        "impact"
+      ]
+    },
+    {
+      "id": "b5",
+      "on_screen_text": "...but *you* don't",
+      "duration_s": 3.4,
+      "visual": "People, cars and trees are flung east, tumbling through the air.",
+      "sfx": [
+        "whoosh",
+        "wind"
+      ]
+    },
+    {
+      "id": "b6",
+      "on_screen_text": "Winds faster than *any hurricane*",
+      "duration_s": 3.4,
+      "visual": "Buildings crumble, debris streams sideways, dust everywhere.",
+      "sfx": [
+        "rumble",
+        "boom"
+      ]
+    },
+    {
+      "id": "b7",
+      "on_screen_text": "Oceans surge *onto land*",
+      "duration_s": 3.4,
+      "visual": "Giant voxel wave rolls across the coast.",
+      "sfx": [
+        "whoosh",
+        "rumble"
+      ]
+    },
+    {
+      "id": "b8",
+      "on_screen_text": "Then it spins again...",
+      "duration_s": 3.0,
+      "visual": "Earth from space jolts back into rotation.",
+      "sfx": [
+        "riser"
+      ]
+    },
+    {
+      "id": "b9",
+      "on_screen_text": "...and it all happens *again*",
+      "duration_s": 3.2,
+      "visual": "Debris flung the other way, dust clouds.",
+      "sfx": [
+        "boom"
+      ]
+    },
+    {
+      "id": "b10",
+      "on_screen_text": "So... *let's not.*",
+      "duration_s": 2.6,
+      "visual": "Pull out to a battered Earth; quiet ending.",
+      "sfx": [
+        "chime"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Earth's surface at the equator moves at about 1,670 km/h due to rotation.",
+      "beat_ids": [
+        "b3"
+      ]
+    },
+    {
+      "id": "c2",
+      "text": "If the ground stopped, unanchored objects and the atmosphere would keep moving at that speed.",
+      "beat_ids": [
+        "b5"
+      ]
+    },
+    {
+      "id": "c3",
+      "text": "Resulting winds would exceed any recorded hurricane winds.",
+      "beat_ids": [
+        "b6"
+      ]
+    },
+    {
+      "id": "c4",
+      "text": "Oceans would surge onto land.",
+      "beat_ids": [
+        "b7"
+      ]
+    }
+  ]
+}

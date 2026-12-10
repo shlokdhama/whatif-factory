@@ -1,0 +1,20 @@
+{
+  "patterns": [
+    {
+      "outlier_id": "1801",
+      "pattern_name": "Impossible premise, instant",
+      "description": "States the impossible change immediately over a calm establishing shot.",
+      "opening_template": "What if [familiar thing] just [vanished]? One second it's there...",
+      "why_it_works": "Curiosity gap with instant payoff.",
+      "mode_fit": "both"
+    },
+    {
+      "outlier_id": "1802",
+      "pattern_name": "Impossible premise + countdown",
+      "description": "Timed premise with an on-screen timer.",
+      "opening_template": "[Thing] disappears for [N] seconds. [timer]",
+      "why_it_works": "The timer gives viewers a reason to stay.",
+      "mode_fit": "visual"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Earth's surface at the equator moves at about 1,670 km/h due to rotation.",
+      "verdict": "supported",
+      "sources": [
+        "https://www.nasa.gov/"
+      ],
+      "note": "fixture"
+    },
+    {
+      "id": "c2",
+      "text": "If the ground stopped, unanchored objects and the atmosphere would keep moving at that speed.",
+      "verdict": "supported",
+      "sources": [
+        "https://www.nasa.gov/"
+      ],
+      "note": "fixture"
+    },
+    {
+      "id": "c3",
+      "text": "Resulting winds would exceed any recorded hurricane winds.",
+      "verdict": "supported",
+      "sources": [
+        "https://www.nasa.gov/"
+      ],
+      "note": "fixture"
+    },
+    {
+      "id": "c4",
+      "text": "Oceans would surge onto land.",
+      "verdict": "supported",
+      "sources": [
+        "https://www.nasa.gov/"
+      ],
+      "note": "fixture"
+    }
+  ]
+}

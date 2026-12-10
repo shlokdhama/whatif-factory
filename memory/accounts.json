@@ -1,0 +1,54 @@
+{
+  "accounts": [
+    {
+      "username": "analyst_dnb",
+      "enabled": true,
+      "note": "reference: what-if science shorts"
+    },
+    {
+      "username": "zenith.whatif",
+      "enabled": true,
+      "note": "reference: what-if science shorts"
+    },
+    {
+      "username": "<add_account_1>",
+      "enabled": false,
+      "note": "placeholder: replace with an Instagram professional (business/creator) account username"
+    },
+    {
+      "username": "<add_account_2>",
+      "enabled": false,
+      "note": "placeholder: replace with an Instagram professional (business/creator) account username"
+    },
+    {
+      "username": "<add_account_3>",
+      "enabled": false,
+      "note": "placeholder: replace with an Instagram professional (business/creator) account username"
+    },
+    {
+      "username": "<add_account_4>",
+      "enabled": false,
+      "note": "placeholder: replace with an Instagram professional (business/creator) account username"
+    },
+    {
+      "username": "<add_account_5>",
+      "enabled": false,
+      "note": "placeholder: replace with an Instagram professional (business/creator) account username"
+    },
+    {
+      "username": "<add_account_6>",
+      "enabled": false,
+      "note": "placeholder: replace with an Instagram professional (business/creator) account username"
+    },
+    {
+      "username": "<add_account_7>",
+      "enabled": false,
+      "note": "placeholder: replace with an Instagram professional (business/creator) account username"
+    },
+    {
+      "username": "<add_account_8>",
+      "enabled": false,
+      "note": "placeholder: replace with an Instagram professional (business/creator) account username"
+    }
+  ]
+}

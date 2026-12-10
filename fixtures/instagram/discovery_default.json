@@ -1,0 +1,340 @@
+{
+  "username": "fixture",
+  "followers_count": 500000,
+  "media_count": 400,
+  "media": {
+    "data": [
+      {
+        "id": "1700",
+        "caption": "What if... #0",
+        "media_type": "VIDEO",
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/FIX0/",
+        "timestamp": "2026-11-01T12:00:00+0000",
+        "like_count": 4652,
+        "comments_count": 232,
+        "view_count": 93046
+      },
+      {
+        "id": "1701",
+        "caption": "What if... #1",
+        "media_type": "VIDEO",
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/FIX1/",
+        "timestamp": "2026-11-02T12:00:00+0000",
+        "like_count": 3722,
+        "comments_count": 186,
+        "view_count": 74443
+      },
+      {
+        "id": "1702",
+        "caption": "What if... #2",
+        "media_type": "VIDEO",
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/FIX2/",
+        "timestamp": "2026-11-03T12:00:00+0000",
+        "like_count": 5772,
+        "comments_count": 288,
+        "view_count": 115448
+      },
+      {
+        "id": "1801",
+        "caption": "What if the Sun disappeared? The scariest part isn't the dark.",
+        "media_type": "VIDEO",
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/FIX3/",
+        "timestamp": "2026-11-04T12:00:00+0000",
+        "like_count": 150000,
+        "comments_count": 204,
+        "view_count": 2400000,
+        "_hook_transcript": "What if the Sun just vanished right now?"
+      },
+      {
+        "id": "1704",
+        "caption": "What if... #4",
+        "media_type": "VIDEO",
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/FIX4/",
+        "timestamp": "2026-11-05T12:00:00+0000",
+        "like_count": 3465,
+        "comments_count": 173,
+        "view_count": 69312
+      },
+      {
+        "id": "1705",
+        "caption": "What if... #5",
+        "media_type": "VIDEO",
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/FIX5/",
+        "timestamp": "2026-11-06T12:00:00+0000",
+        "like_count": 5811,
+        "comments_count": 290,
+        "view_count": 116222
+      },
+      {
+        "id": "1706",
+        "caption": "What if... #6",
+        "media_type": "VIDEO",
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/FIX6/",
+        "timestamp": "2026-11-07T12:00:00+0000",
+        "like_count": 9425,
+        "comments_count": 471,
+        "view_count": 188513
+      },
+      {
+        "id": "1707",
+        "caption": "What if... #7",
+        "media_type": "VIDEO",
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/FIX7/",
+        "timestamp": "2026-11-08T12:00:00+0000",
+        "like_count": 8603,
+        "comments_count": 430,
+        "view_count": 172063
+      },
+      {
+        "id": "1708",
+        "caption": "What if... #8",
+        "media_type": "VIDEO",
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/FIX8/",
+        "timestamp": "2026-11-09T12:00:00+0000",
+        "like_count": 8356,
+        "comments_count": 417,
+        "view_count": 167122
+      },
+      {
+        "id": "1802",
+        "caption": "What if oxygen disappeared for 5 seconds? ⏱",
+        "media_type": "VIDEO",
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/FIX9/",
+        "timestamp": "2026-11-10T12:00:00+0000",
+        "like_count": 120000,
+        "comments_count": 227,
+        "view_count": 1900000
+      },
+      {
+        "id": "1710",
+        "caption": "What if... #10",
+        "media_type": "VIDEO",
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/FIX10/",
+        "timestamp": "2026-11-11T12:00:00+0000",
+        "like_count": 6756,
+        "comments_count": 337,
+        "view_count": 135135
+      },
+      {
+        "id": "1711",
+        "caption": "What if... #11",
+        "media_type": "VIDEO",
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/FIX11/",
+        "timestamp": "2026-11-12T12:00:00+0000",
+        "like_count": 4936,
+        "comments_count": 246,
+        "view_count": 98735
+      },
+      {
+        "id": "1712",
+        "caption": "What if... #12",
+        "media_type": "VIDEO",
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/FIX12/",
+        "timestamp": "2026-11-13T12:00:00+0000",
+        "like_count": 4208,
+        "comments_count": 210,
+        "view_count": 84173
+      },
+      {
+        "id": "1713",
+        "caption": "What if... #13",
+        "media_type": "VIDEO",
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/FIX13/",
+        "timestamp": "2026-11-14T12:00:00+0000",
+        "like_count": 3743,
+        "comments_count": 187,
+        "view_count": 74865
+      },
+      {
+        "id": "1714",
+        "caption": "What if... #14",
+        "media_type": "VIDEO",
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/FIX14/",
+        "timestamp": "2026-11-15T12:00:00+0000",
+        "like_count": 4500,
+        "comments_count": 225,
+        "view_count": 90016
+      },
+      {
+        "id": "1715",
+        "caption": "What if... #15",
+        "media_type": "VIDEO",
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/FIX15/",
+        "timestamp": "2026-11-16T12:00:00+0000",
+        "like_count": 9492,
+        "comments_count": 474,
+        "view_count": 189846
+      },
+      {
+        "id": "1716",
+        "caption": "What if... #16",
+        "media_type": "VIDEO",
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/FIX16/",
+        "timestamp": "2026-11-17T12:00:00+0000",
+        "like_count": 8802,
+        "comments_count": 440,
+        "view_count": 176048
+      },
+      {
+        "id": "1717",
+        "caption": "What if... #17",
+        "media_type": "VIDEO",
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/FIX17/",
+        "timestamp": "2026-11-18T12:00:00+0000",
+        "like_count": 8646,
+        "comments_count": 432,
+        "view_count": 172931
+      },
+      {
+        "id": "1718",
+        "caption": "What if... #18",
+        "media_type": "VIDEO",
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/FIX18/",
+        "timestamp": "2026-11-19T12:00:00+0000",
+        "like_count": 8603,
+        "comments_count": 430,
+        "view_count": 172062
+      },
+      {
+        "id": "1719",
+        "caption": "What if... #19",
+        "media_type": "VIDEO",
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/FIX19/",
+        "timestamp": "2026-11-20T12:00:00+0000",
+        "like_count": 4354,
+        "comments_count": 217,
+        "view_count": 87080
+      },
+      {
+        "id": "1720",
+        "caption": "What if... #20",
+        "media_type": "VIDEO",
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/FIX20/",
+        "timestamp": "2026-11-21T12:00:00+0000",
+        "like_count": 5168,
+        "comments_count": 258,
+        "view_count": 103378
+      },
+      {
+        "id": "1721",
+        "caption": "What if... #21",
+        "media_type": "VIDEO",
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/FIX21/",
+        "timestamp": "2026-11-22T12:00:00+0000",
+        "like_count": 7388,
+        "comments_count": 369,
+        "view_count": 147776
+      },
+      {
+        "id": "1722",
+        "caption": "What if... #22",
+        "media_type": "VIDEO",
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/FIX22/",
+        "timestamp": "2026-11-23T12:00:00+0000",
+        "like_count": 8123,
+        "comments_count": 406,
+        "view_count": 162465
+      },
+      {
+        "id": "1723",
+        "caption": "What if... #23",
+        "media_type": "VIDEO",
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/FIX23/",
+        "timestamp": "2026-11-24T12:00:00+0000",
+        "like_count": 8982,
+        "comments_count": 449,
+        "view_count": 179650
+      },
+      {
+        "id": "1724",
+        "caption": "What if... #24",
+        "media_type": "VIDEO",
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/FIX24/",
+        "timestamp": "2026-11-25T12:00:00+0000",
+        "like_count": 9160,
+        "comments_count": 458,
+        "view_count": 183207
+      },
+      {
+        "id": "1725",
+        "caption": "What if... #25",
+        "media_type": "VIDEO",
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/FIX25/",
+        "timestamp": "2026-11-26T12:00:00+0000",
+        "like_count": 3607,
+        "comments_count": 180,
+        "view_count": 72140
+      },
+      {
+        "id": "1726",
+        "caption": "What if... #26",
+        "media_type": "VIDEO",
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/FIX26/",
+        "timestamp": "2026-11-27T12:00:00+0000",
+        "like_count": 7240,
+        "comments_count": 362,
+        "view_count": 144819
+      },
+      {
+        "id": "1727",
+        "caption": "What if... #27",
+        "media_type": "VIDEO",
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/FIX27/",
+        "timestamp": "2026-11-28T12:00:00+0000",
+        "like_count": 7701,
+        "comments_count": 385,
+        "view_count": 154038
+      },
+      {
+        "id": "1728",
+        "caption": "What if... #28",
+        "media_type": "VIDEO",
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/FIX28/",
+        "timestamp": "2026-11-01T12:00:00+0000",
+        "like_count": 6541,
+        "comments_count": 327,
+        "view_count": 130833
+      },
+      {
+        "id": "1729",
+        "caption": "What if... #29",
+        "media_type": "VIDEO",
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/FIX29/",
+        "timestamp": "2026-11-02T12:00:00+0000",
+        "like_count": 4244,
+        "comments_count": 212,
+        "view_count": 84890
+      }
+    ]
+  }
+}

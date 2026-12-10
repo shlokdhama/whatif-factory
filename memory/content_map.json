@@ -1,0 +1,198 @@
+{
+  "topics": [
+    {
+      "id": "t001",
+      "question": "What if the Moon disappeared?",
+      "status": "idea",
+      "notes": "demo exists; tides, night light, axial tilt (demo rendered; avoid as a daily topic unless you want to post the demo)"
+    },
+    {
+      "id": "t002",
+      "question": "What if Earth stopped spinning for 5 seconds?",
+      "status": "idea",
+      "notes": "demo exists; inertia, winds, oceans (demo rendered; avoid as a daily topic unless you want to post the demo)"
+    },
+    {
+      "id": "t003",
+      "question": "What if all humans disappeared at once?",
+      "status": "idea",
+      "notes": "cities reclaimed by nature, timeline"
+    },
+    {
+      "id": "t004",
+      "question": "What if hydrogen disappeared for 5 seconds?",
+      "status": "idea",
+      "notes": "water, Sun, organic molecules fall apart"
+    },
+    {
+      "id": "t005",
+      "question": "What if gravity was cut in half?",
+      "status": "idea",
+      "notes": "jumping, buildings, atmosphere, oceans"
+    },
+    {
+      "id": "t006",
+      "question": "What if the Sun suddenly vanished?",
+      "status": "idea",
+      "notes": "8 minutes of light, orbits fly straight, freezing"
+    },
+    {
+      "id": "t007",
+      "question": "What if Earth had rings like Saturn?",
+      "status": "idea",
+      "notes": "night sky, shadows on seasons, satellites"
+    },
+    {
+      "id": "t008",
+      "question": "What if all ice on Earth melted?",
+      "status": "idea",
+      "notes": "sea level ~70 m, coastal cities underwater"
+    },
+    {
+      "id": "t009",
+      "question": "What if an asteroid the size of a city hit the ocean?",
+      "status": "idea",
+      "notes": "megatsunami, impact winter"
+    },
+    {
+      "id": "t010",
+      "question": "What if Earth's oxygen doubled?",
+      "status": "idea",
+      "notes": "giant insects, fires burn wildly"
+    },
+    {
+      "id": "t011",
+      "question": "What if friction disappeared?",
+      "status": "idea",
+      "notes": "can't walk, knots untie, everything slides"
+    },
+    {
+      "id": "t012",
+      "question": "What if Earth was a cube?",
+      "status": "idea",
+      "notes": "gravity points to the centre, oceans pool, edge atmosphere"
+    },
+    {
+      "id": "t013",
+      "question": "What if you fell into a hole through the Earth?",
+      "status": "idea",
+      "notes": "~42 minutes to the other side, oscillation"
+    },
+    {
+      "id": "t014",
+      "question": "What if the Earth's core stopped spinning/cooled?",
+      "status": "idea",
+      "notes": "magnetic field loss, solar wind, auroras"
+    },
+    {
+      "id": "t015",
+      "question": "What if it rained for a whole year?",
+      "status": "idea",
+      "notes": "floods, ecosystems, soils"
+    },
+    {
+      "id": "t016",
+      "question": "What if all volcanoes erupted at once?",
+      "status": "idea",
+      "notes": "volcanic winter, ash, acid rain"
+    },
+    {
+      "id": "t017",
+      "question": "What if the Earth stopped orbiting the Sun?",
+      "status": "idea",
+      "notes": "falls into the Sun in ~65 days"
+    },
+    {
+      "id": "t018",
+      "question": "What if a black hole the size of a marble appeared?",
+      "status": "idea",
+      "notes": "mass of Earth, tidal effects"
+    },
+    {
+      "id": "t019",
+      "question": "What if all insects disappeared?",
+      "status": "idea",
+      "notes": "pollination collapse, food chains"
+    },
+    {
+      "id": "t020",
+      "question": "What if Earth had two Moons?",
+      "status": "idea",
+      "notes": "bigger tides, eclipses, brighter nights"
+    },
+    {
+      "id": "t021",
+      "question": "What if the oceans were drained?",
+      "status": "idea",
+      "notes": "trenches revealed, climate shift, rainfall"
+    },
+    {
+      "id": "t022",
+      "question": "What if the speed of light was 100 km/h?",
+      "status": "idea",
+      "notes": "relativity in daily life (keep claims careful)"
+    },
+    {
+      "id": "t023",
+      "question": "What if the Earth was twice as big?",
+      "status": "idea",
+      "notes": "stronger gravity, shorter animals, thicker air"
+    },
+    {
+      "id": "t024",
+      "question": "What if trees stopped growing?",
+      "status": "idea",
+      "notes": "CO2, oxygen buffer, timeline"
+    },
+    {
+      "id": "t025",
+      "question": "What if a supervolcano erupted (Yellowstone)?",
+      "status": "idea",
+      "notes": "ash spread, temperature drop"
+    },
+    {
+      "id": "t026",
+      "question": "What if Earth's magnetic field flipped tomorrow?",
+      "status": "idea",
+      "notes": "compasses, satellites, auroras at low latitudes"
+    },
+    {
+      "id": "t027",
+      "question": "What if we lived on the Moon?",
+      "status": "idea",
+      "notes": "1/6 gravity, no air, long days"
+    },
+    {
+      "id": "t028",
+      "question": "What if the Sahara turned green?",
+      "status": "idea",
+      "notes": "rainfall, dust, Amazon fertilisation"
+    },
+    {
+      "id": "t029",
+      "question": "What if the Earth stopped tilting?",
+      "status": "idea",
+      "notes": "no seasons, climate bands"
+    },
+    {
+      "id": "t030",
+      "question": "What if every human jumped at the same time?",
+      "status": "idea",
+      "notes": "barely any effect; fun myth-buster"
+    },
+    {
+      "id": "t031",
+      "question": "What if the Moon was as close as the ISS?",
+      "status": "idea",
+      "notes": "Roche limit, ring formation"
+    },
+    {
+      "id": "t032",
+      "question": "What if all ants vanished?",
+      "status": "idea",
+      "notes": "soil, seed dispersal, decomposition"
+    }
+  ],
+  "lessons": [],
+  "mode_comparison": null
+}

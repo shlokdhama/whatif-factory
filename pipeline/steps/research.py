@@ -17,7 +17,7 @@ MAX_OUTLIERS = 12
 
 
 def _hook_transcript(ctx: RunContext, m: dict) -> tuple[str, str]:
-    if ctx.dry_run:
+    if ctx.mock_social:
         t = m.get("_hook_transcript")
         return (t, "high") if t else ("", "low")
     url = m.get("media_url")
@@ -49,10 +49,10 @@ def run(ctx: RunContext) -> None:
     rc = ctx.cfg["research"]
     accounts = [a for a in ctx.mem_read("accounts.json")["accounts"]
                 if a.get("username") and not a["username"].startswith("<") and a.get("enabled", True)]
-    ig = Instagram(dry_run=ctx.dry_run, log=ctx.log)
+    ig = Instagram(dry_run=ctx.mock_social, log=ctx.log)
     result = {"date": ctx.date, "accounts": [], "outliers": [], "notes": []}
 
-    if not ctx.dry_run and not (ig.token and ig.user_id):
+    if not ctx.mock_social and not (ig.token and ig.user_id):
         result["notes"].append("skipped: IG_ACCESS_TOKEN / IG_USER_ID not set")
         ctx.log.warning("research skipped: no Instagram credentials yet")
         ctx.write("outliers.json", validate("outliers", result))

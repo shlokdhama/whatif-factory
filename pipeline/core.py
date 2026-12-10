@@ -71,6 +71,11 @@ def setup_logging(cfg: dict, job: str, date: str) -> Path:
     fmt = logging.Formatter("%(asctime)s %(levelname)s %(name)s: %(message)s")
     fh = logging.FileHandler(log_path, encoding="utf-8")
     fh.setFormatter(fmt)
+    for stream in (sys.stdout, sys.stderr):
+        try:
+            stream.reconfigure(encoding="utf-8", errors="replace")
+        except (AttributeError, ValueError):
+            pass
     sh = logging.StreamHandler(sys.stdout)
     sh.setFormatter(fmt)
     root.addHandler(fh)
@@ -86,19 +91,21 @@ class RunContext:
     """Everything a step needs: the date, its run folder, config, mode flags."""
 
     def __init__(self, date: str | None = None, dry_run: bool = False, cfg: dict | None = None,
-                 no_render: bool = False, log_path: Path | None = None):
+                 no_render: bool = False, log_path: Path | None = None, mock_social: bool = False):
         load_env()
         self.cfg = cfg or load_config()
         self.date = date or today_str(self.cfg)
         self.dry_run = dry_run
         self.no_render = no_render
+        # mock_social: real Claude agents, but Instagram/YouTube calls use fixtures (phase C testing)
+        self.mock_social = mock_social or dry_run
         self.log_path = log_path
         self.root = ROOT
         self.run_dir = ROOT / self.cfg["paths"]["runs"] / self.date
         self.run_dir.mkdir(parents=True, exist_ok=True)
         self.memory_dir = ROOT / self.cfg["paths"]["memory"]
-        if dry_run:
-            # Dry runs never touch real memory: work on a copy inside the run folder.
+        if dry_run or mock_social:
+            # Test runs never touch real memory: work on a copy inside the run folder.
             self.memory_dir = self.run_dir / "_memory"
             if not self.memory_dir.exists():
                 import shutil

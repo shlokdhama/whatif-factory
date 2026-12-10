@@ -1,0 +1,18 @@
+{
+  "beats": [
+    {
+      "id": "b3",
+      "on_screen_text": "The equator moves *~1,670 km/h*"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Earth's surface at the equator moves at about 1,670 km/h.",
+      "beat_ids": [
+        "b3"
+      ]
+    }
+  ],
+  "removed_claim_ids": []
+}

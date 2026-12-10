@@ -1,0 +1,74 @@
+{
+  "patterns": [
+    {
+      "id": "impossible-premise-instant",
+      "name": "Impossible premise, instant",
+      "description": "Open on the normal world, state the impossible change in under 2 s, and show it happen immediately.",
+      "opening_template": "What if [familiar thing] just [vanished/stopped]? One second it's there. The next, [consequence].",
+      "why_it_works": "Curiosity gap plus instant visual payoff.",
+      "mode_fit": "both",
+      "status": "seed",
+      "sources": [],
+      "uses": 0,
+      "hits": 0,
+      "flops": 0,
+      "added": "seed"
+    },
+    {
+      "id": "impossible-premise-countdown",
+      "name": "Impossible premise + countdown",
+      "description": "A short, timed version of the premise with an on-screen timer, so viewers stay to see the timer end.",
+      "opening_template": "[Thing] stops for just [N] seconds. [timer appears]",
+      "why_it_works": "The timer creates a built-in reason to keep watching.",
+      "mode_fit": "visual",
+      "status": "seed",
+      "sources": [],
+      "uses": 0,
+      "hits": 0,
+      "flops": 0,
+      "added": "seed"
+    },
+    {
+      "id": "you-are-there",
+      "name": "You are there",
+      "description": "Put the viewer in the scene ('you're walking down the street when...').",
+      "opening_template": "You're [doing normal thing] when suddenly [impossible change].",
+      "why_it_works": "Second person makes the stakes personal.",
+      "mode_fit": "voiceover",
+      "status": "seed",
+      "sources": [],
+      "uses": 0,
+      "hits": 0,
+      "flops": 0,
+      "added": "seed"
+    },
+    {
+      "id": "shocking-number",
+      "name": "Shocking number first",
+      "description": "Lead with a verified, surprising number, then the what-if.",
+      "opening_template": "[Big verified number]. That's [what it means]. Now imagine [what if].",
+      "why_it_works": "Concrete numbers stop the scroll.",
+      "mode_fit": "both",
+      "status": "seed",
+      "sources": [],
+      "uses": 0,
+      "hits": 0,
+      "flops": 0,
+      "added": "seed"
+    },
+    {
+      "id": "worst-part-tease",
+      "name": "The worst part is...",
+      "description": "Name an obvious consequence, then tease a less obvious, scarier one that comes later.",
+      "opening_template": "If [premise], [obvious effect] would be the least of our problems.",
+      "why_it_works": "Open loop: viewers wait for the 'worst part'.",
+      "mode_fit": "voiceover",
+      "status": "seed",
+      "sources": [],
+      "uses": 0,
+      "hits": 0,
+      "flops": 0,
+      "added": "seed"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "variants": [
+    {
+      "pattern_name": "Countdown, result first",
+      "description": "Show the aftermath first, then rewind to the timer.",
+      "opening_template": "This is Earth [N] seconds after [premise]. [rewind + timer]",
+      "based_on": "impossible-premise-countdown"
+    },
+    {
+      "pattern_name": "Countdown with stakes number",
+      "description": "Add a shocking number to the timer card.",
+      "opening_template": "[N] seconds. [big number]. [premise]",
+      "based_on": "impossible-premise-countdown"
+    },
+    {
+      "pattern_name": "Countdown, you are there",
+      "description": "Second person framing with timer.",
+      "opening_template": "You have [N] seconds before [premise].",
+      "based_on": "impossible-premise-countdown"
+    }
+  ]
+}
